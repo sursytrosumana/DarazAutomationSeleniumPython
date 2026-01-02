@@ -1,0 +1,10 @@
+{
+  "allure": {
+    "directory": "reports/allure-results",
+    "clean": true,
+    "environment": {
+      "browser": "Chrome",
+      "environment": "QA"
+    }
+  }
+}
